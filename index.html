@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matthew Mardis</title>
+  <meta name="description" content="Matthew Mardis: Managerial Economics major with an IT minor at UMass Amherst. Experience, education, skills and contact.">
+  <meta name="theme-color" content="#0E4A38">
+  <meta property="og:title" content="Matthew Mardis">
+  <meta property="og:description" content="Managerial Economics, IT minor, UMass Amherst. Experience in financial operations, bookkeeping and client service.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230E4A38'/%3E%3Cpath d='M7 24V8h3l6 9 6-9h3v16h-3V13l-6 9-6-9v11z' fill='%23F1F5F0'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,700&family=Instrument+Sans:wght@400;600&display=swap">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <a class="skip" href="#experience">Skip to experience</a>
+
+  <div class="shell">
+    <header class="side">
+      <img class="photo" src="./assets/photo.jpg" width="160" height="160" alt="Portrait of Matthew Mardis, smiling, in a dark blazer and white shirt">
+      <h1 class="name" id="name"></h1>
+      <p class="headline" id="headline"></p>
+      <p class="intro" id="intro"></p>
+
+      <ul class="links" aria-label="Contact links">
+        <li><a id="link-email" href="#">Email</a></li>
+        <li><a id="link-linkedin" href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="./assets/Matthew-Mardis-Resume.pdf" target="_blank" rel="noopener">Résumé (PDF)</a></li>
+      </ul>
+
+      <nav class="nav" aria-label="Sections">
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#outside">Outside work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </header>
+
+    <main class="main">
+      <section id="experience" aria-labelledby="h-experience">
+        <h2 id="h-experience">Experience</h2>
+        <p class="lede">Two internships and two volunteer posts, newest first. Select a row to read the details.</p>
+
+        <div class="filter" role="group" aria-label="Filter experience by kind of work">
+          <span class="filter-label">Show</span>
+          <div id="filter-buttons"></div>
+        </div>
+        <p class="count" id="count" role="status" aria-live="polite"></p>
+
+        <div class="ledger" id="ledger">
+          <div class="ledger-head" aria-hidden="true">
+            <span>Dates</span><span>Entry</span><span>Place</span>
+          </div>
+          <div id="rows"></div>
+          <p class="empty" id="empty" hidden>No roles match this filter. Choose All to see every entry.</p>
+        </div>
+      </section>
+
+      <section id="education" aria-labelledby="h-education">
+        <h2 id="h-education">Education</h2>
+        <div class="ledger">
+          <div class="plain-row">
+            <span class="dates" id="edu-when"></span>
+            <div>
+              <p class="row-title" id="edu-school"></p>
+              <p class="muted" id="edu-detail"></p>
+              <ul class="bullets" id="edu-lines"></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="skills" aria-labelledby="h-skills">
+        <h2 id="h-skills">Skills</h2>
+        <div class="ledger" id="skills-list"></div>
+      </section>
+
+      <section id="projects" aria-labelledby="h-projects">
+        <h2 id="h-projects">Projects</h2>
+        <div class="ledger" id="projects-list"></div>
+      </section>
+
+      <section id="outside" aria-labelledby="h-outside">
+        <h2 id="h-outside">Outside work</h2>
+        <div class="ledger" id="outside-list"></div>
+      </section>
+
+      <section id="contact" aria-labelledby="h-contact">
+        <h2 id="h-contact">Contact</h2>
+        <p class="lede">Email is the fastest way to reach me.</p>
+        <p><a class="big-link" id="contact-email" href="#"></a></p>
+        <p><a class="big-link" id="contact-linkedin" href="#" target="_blank" rel="noopener">LinkedIn profile</a></p>
+      </section>
+
+      <footer class="foot">
+        <p>Matthew Mardis, <span id="loc"></span></p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="./data.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
