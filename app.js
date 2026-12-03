@@ -109,9 +109,18 @@
   });
 
   S.PROJECTS.forEach((p) => {
-    const row = el("div", "plain-row" + (p.status === "Reserved" ? " reserved" : ""));
+    const row = el("div", "plain-row");
     const body = el("div");
-    body.append(el("p", "row-title", p.title), el("p", "muted", p.text));
+    body.append(el("p", "row-title", p.title));
+    if (p.draft) body.append(el("p", "draft-flag", "DRAFT \u2014 rewrite in my own words"));
+    body.append(el("p", "muted", p.text));
+    if (p.chart) {
+      const fig = el("figure", "chart");
+      const img = el("img");
+      img.src = p.chart.src; img.alt = p.chart.alt; img.loading = "lazy";
+      fig.append(img, el("figcaption", "muted", p.chart.caption));
+      body.append(fig);
+    }
     row.append(el("span", "dates", p.status), body);
     $("projects-list").append(row);
   });

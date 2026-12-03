@@ -88,17 +88,18 @@ window.SITE = {
     { group: "Languages", items: ["English (native)", "Cantonese (conversational)", "Spanish (intermediate)"] }
   ],
 
-  // The one project that exists today, plus a reserved row for the next one.
+  // Project summary: Summary rewritten by Matthew on 2026-12-03 (original draft came from project/report/main.tex).
   PROJECTS: [
     {
       title: "AI and the Future of My Industry",
-      status: "In progress",
-      text: "Course project for RESECON 490AI at UMass Amherst: an industry study of small and independent investment advisory firms in the U.S., with a South Florida focus, and how generative AI may change them."
-    },
-    {
-      title: "Next entry",
-      status: "Reserved",
-      text: "Space for the next project. Add it in data.js."
+      status: "RESECON 490AI, Fall 2026",
+      draft: false,
+      text: "I have researched small, independent investment advisory firms in the United States, with a focus on Florida. They are classified under NAICS 523940. Based on data from the Bureau of Labor Statistics, this sector is expanding: in 2025 the United States had 91,096 establishments and 522,613 jobs, up 3.4% and 3.2% respectively from 2024. Since 2022, the number of establishments has increased by 13.8% nationally, 14.7% in Florida, 15.5% in Palm Beach, 13.0% in Miami-Dade, and only 7.4% in Broward. Based on these data, I infer that the industry is in a growth phase and may be starting to consolidate. Because the data count only establishments, I was unable to distinguish small independent firms from branches of larger firms. Regarding generative AI, I found no research that examines how it affects junior positions, fees, or margins at investment advisory firms. The closest research looks at other sectors and its results are mixed: one study reports that employment for people aged 22 to 25 in the most AI-exposed positions is 19% below trend. Another study, in Denmark, found no effect on financial advisors. Based on my analysis, I believe the biggest benefits will go to larger firms and experienced advisors, while those in junior positions will likely face the greatest risks. This is my judgment, not a measured result.",
+      chart: {
+        src: "./central_chart.png",
+        alt: "Line chart of investment-advisory establishments, indexed so 2022 equals 100, for the U.S., Florida, Palm Beach, Miami-Dade and Broward, 2022 to 2025.",
+        caption: "Investment-advisory establishments grew in all five areas from 2022 to 2025, and Broward grew the least. Source: BLS Quarterly Census of Employment and Wages, NAICS 523940, private ownership; index calculated by the author."
+      }
     }
   ],
 

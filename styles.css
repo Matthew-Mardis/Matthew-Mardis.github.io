@@ -199,7 +199,10 @@ h2 {
 
 .plain-row { display: grid; grid-template-columns: 1fr; gap: 4px; padding: 16px 0; }
 .plain-row p { margin: 0; }
-.plain-row.reserved .row-title { color: var(--muted); }
+.draft-flag { font-size: var(--fs-1); font-weight: 600; color: var(--signal); margin: 4px 0 8px; }
+.chart { margin: 16px 0 0; }
+.chart img { display: block; width: 100%; height: auto; border: 1px solid var(--muted); background: #fff; }
+.chart figcaption { margin-top: 8px; font-size: var(--fs-1); }
 
 /* From 700px the ledger shows its real columns: dates | entry | place. */
 @media (min-width: 700px) {
