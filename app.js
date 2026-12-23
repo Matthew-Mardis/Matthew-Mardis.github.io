@@ -114,6 +114,17 @@
     body.append(el("p", "row-title", p.title));
     if (p.draft) body.append(el("p", "draft-flag", "DRAFT \u2014 rewrite in my own words"));
     body.append(el("p", "muted", p.text));
+    if (p.links) {
+      const list = el("ul", "bullets");
+      p.links.forEach((l) => {
+        const item = el("li");
+        const a = el("a", "", l.label);
+        a.href = l.href; a.target = "_blank"; a.rel = "noopener";
+        item.append(a);
+        list.append(item);
+      });
+      body.append(list);
+    }
     if (p.chart) {
       const fig = el("figure", "chart");
       const img = el("img");
